@@ -16,6 +16,52 @@
 ```db.test.insert({"test":"success"})```
 If Success: ```WriteResult({ "nInserted" : 1 })``` would show up
 
+## Import Data
+### From JSON
+When disconnected from mongod (not inside mongo shell: quit() to make sure)
+
+```mongoimport --db <databasename> --collection <collectionname> --jsonArray --file <filename.json>```
+
+[Example]:
+
+```mongoimport --db testdatabase --collection testcollection --jsonArray --file test.json```
+
+What will happen after successfully imported: 
+
+**Terminal Return**
+```
+2018-07-06T11:54:17.872-0500	connected to: localhost
+2018-07-06T11:54:17.944-0500	imported 1 document
+```
+**On Mongod Shell:**
+```
+2018-07-06T11:54:17.872-0500 I NETWORK  [listener] connection accepted from 127.0.0.1:60148 #6 (1 connection now open)
+2018-07-06T11:54:17.874-0500 I STORAGE  [conn6] createCollection: databasename.collectionname with generated UUID: 
+290a9b14-af4f-45a7-9c7d-b96075962638
+2018-07-06T11:54:17.947-0500 I NETWORK  [conn6] end connection 127.0.0.1:60148 (0 connections now open)
+```
+## CRUD
+### Connect
+1. connect to mongo shell
+`mongo`
+2. switch to database
+`use <databasename>`
+[Example]: `use testdatabase`
+
+3. `show collections`
+
+### Find
+`db.<collectionname>.find({})`
+### Create
+`db.<collectionname>.insert({})`
+### Update
+`db.<collectionname>.update({})`
+
+`db.<collectionname>.update({},$addToSet{})`
+### Remove
+`db.<collectionname>.remoce({})`
+### Remove Collection
+`db.<collectionname>.drop()`
 ## FAQ
 [What is /usr/local/bin](https://unix.stackexchange.com/questions/4186/what-is-usr-local-bin)
 
