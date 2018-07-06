@@ -1,4 +1,3 @@
-# MongoDB
 ## Installation 
 1. Download [Here](https://www.mongodb.com/download-center#community)
 2. Open Terminal Window at bin 
