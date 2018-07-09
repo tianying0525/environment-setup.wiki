@@ -67,6 +67,8 @@ What will happen after successfully imported:
 
 [Understanding File Permissions: What Does “Chmod 777” Mean?](https://www.maketecheasier.com/file-permissions-what-does-chmod-777-means/)
 
+[https://docs.mongodb.com/manual/reference/mongo-shell/](mongo Shell Quick Reference)
+
 ## Connection with Node.js
 Simple code [here](https://github.com/tianying0525/environment-setup/blob/master/mongodb/check_connection.js)
 
