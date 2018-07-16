@@ -1,4 +1,8 @@
 ## Basic Command
+
+### Unexpected Shut Down
+`psql -p 5433 -h /var/run/postgresql`
+
 ### Build-in Help
 `psql --help`
 
