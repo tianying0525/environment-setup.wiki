@@ -22,6 +22,7 @@ There's no "disconnect" in PostgreSQL, instead, we go back to other databases by
 
 ## Reference
 [How to import CSV file data into a PostgreSQL table?](https://stackoverflow.com/questions/2987433/how-to-import-csv-file-data-into-a-postgresql-table)
+
 [Postgres could not connect to server](https://stackoverflow.com/questions/13410686/postgres-could-not-connect-to-server) Answer by Juno Choo
 
 ## Note
