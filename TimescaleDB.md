@@ -12,7 +12,7 @@ Under connection options, we could find default setting
 ### Connect
 `psql -U <default username>`
 
-### Disconnect
+### Disconnect from a databases
 There's no "disconnect" in PostgreSQL, instead, we go back to other databases by:
 1. `\l` to list all the databases we have
 2. `\c <databasename>` to **connect/switch** the target database
